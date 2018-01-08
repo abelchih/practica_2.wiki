@@ -1,1 +1,1 @@
-![UOC](http://www.uoc.edu/portal/ca/index.html)
+![UOC](https://www.google.es/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiL_sjdq8nYAhXFbxQKHU1HAbYQjRwIBw&url=https%3A%2F%2Fwww.uoc.edu%2Fportal%2Fes%2Fnews%2Factualitat%2F2016%2F202-nueva-marca-uoc.html&psig=AOvVaw2iW92Wh1k0iNpGJQLSAQ8L&ust=1515534397895429http://www.uoc.edu/portal/ca/index.html)
