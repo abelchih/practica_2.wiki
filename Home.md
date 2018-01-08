@@ -1,1 +1,1 @@
-![UOC](http://cv.uoc.edu/rb/inici/grid)
+![UOC]http://www.uoc.edu/portal/ca/index.html
